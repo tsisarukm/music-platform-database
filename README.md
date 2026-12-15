@@ -1,20 +1,10 @@
 # Music Platform Database
 
-**Collaborative database-design coursework**
+A relational database project for a music platform: 12 tables, integrity constraints and analytical queries.
 
-A relational model for a music platform, with entities and relationships represented across **12 tables**. The project combines schema construction, data integrity and analytical queries.
+- [music-platform.sql](music-platform.sql) — schema, example data, joins and aggregations.
+- [Presentation](docs/presentation.pptx) — database design and project overview.
 
-## What is included
+Run the SQL against a disposable local database: it includes schema-reset statements. Review the dialect before execution.
 
-- Primary and foreign keys, relationship modeling and integrity constraints.
-- Example data and SQL queries using joins, aggregation, `GROUP BY` and `HAVING`.
-- A presentation explaining the database project.
-
-| File | Description |
-| --- | --- |
-| [SQLite-2.sql](SQLite-2.sql) | Schema, data and analytical queries |
-| [Project presentation](ЦисарукМиннеахметова10.pptx) | Design and project overview |
-
-Run the SQL only against a disposable local database: the file includes schema-reset statements. Review its SQL dialect before execution.
-
-**Collaboration:** the presentation credits Tsisaruk and Minneakhmetova. This repository presents the shared project; it does not attribute every component to one contributor.
+Collaborative coursework by Tsisaruk and Minneakhmetova, as credited in the presentation.
